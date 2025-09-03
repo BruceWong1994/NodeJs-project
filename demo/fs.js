@@ -122,9 +122,9 @@ readFileStream(newPath)
 const fileAccess = async (path) => {
     try {
         await fs.promises.access(path)
-        console.log(`${path} :文件/目录存在`)
+        console.log(`${path} :文件存在`)
     } catch (err) {
-        console.error(`文件/目录不存在 ${err}`)
+        console.error(`文件不存在 ${err}`)
     }
 }
 
